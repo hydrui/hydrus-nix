@@ -18,11 +18,11 @@
 let
   pythonPackages = python3.pkgs;
   importJob = builtins.fromJSON (builtins.readFile ./importJob.json);
-  version = "0.80.0-unstable-b1e048f";
+  version = "0.81.0-unstable-f70429c";
   src = fetchgit {
     url = "https://gitgud.io/thatfuckingbird/hydownloader";
-    rev = "b1e048f44e4918c92517bb51ee49f0b6eec0c459";
-    hash = "sha256-mA2rb+I08sxvq6wd1NLxYS0gmHBZcYDFoIf4z0kK+1k=";
+    rev = "f70429c8a4f1cf2aa092814a7a400f7d878b91a6";
+    hash = "sha256-u7ERyNmlW1g5MLywAne5bxi/q27wXlcQ8XG2nJzxekM=";
   };
 in
 pythonPackages.buildPythonApplication {
