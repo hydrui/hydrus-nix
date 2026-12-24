@@ -24,14 +24,14 @@ let
 in
 python3Packages.buildPythonApplication rec {
   pname = "hydrus";
-  version = "699";
+  version = "700";
   pyproject = false;
 
   src = fetchFromGitHub {
     owner = "hydrusnetwork";
     repo = "hydrus";
     tag = "v${version}";
-    hash = "sha256-uaxxCdBZuobP2hR0Ajv/z/TTh8OQI/oW4V1H9vGi45s=";
+    hash = "sha256-wvL/2+OoYXyU+sChqg5uBUQ9vx3vgGR24nB4PY9FIQQ=";
   };
 
   nativeBuildInputs = [
