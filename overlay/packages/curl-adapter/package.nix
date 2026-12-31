@@ -11,12 +11,12 @@
 
 buildPythonPackage rec {
   pname = "curl_adapter";
-  version = "1.2.2";
+  version = "1.2.3";
   pyproject = true;
 
   src = fetchPypi {
     inherit pname version;
-    hash = "sha256-TnZUa18Djgbfk/nx+OPCqWqziKQaqVnrNJ7U/dcSgMg=";
+    hash = "sha256-COZQnfSfbVt1uIiTmQxd+HMO1Qetq+EA0g0eUkPwJd4=";
   };
 
   build-system = [ setuptools ];
